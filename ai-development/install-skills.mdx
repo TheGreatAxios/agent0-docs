@@ -1,0 +1,111 @@
+---
+title: "Installing Agent0 Skills"
+description: "How to install and configure Agent0 skills for AI development"
+---
+
+# Installing Agent0 Skills
+
+This guide covers how to install and set up Agent0 skills for your AI development workflow.
+
+## Prerequisites
+
+Before installing Agent0 skills, ensure you have:
+
+- Node.js 18+ or Python 3.9+
+- A code editor (VS Code recommended)
+- Git installed on your system
+
+## Installation
+
+### For VS Code
+
+1. Open VS Code
+2. Navigate to the Extensions marketplace
+3. Search for "Agent0"
+4. Click **Install** on the Agent0 extension
+
+### For Cursor
+
+1. Open Cursor
+2. Go to Settings > Extensions
+3. Search for "Agent0" 
+4. Install the Agent0 extension
+
+### For Claude Desktop
+
+Agent0 skills can be added to Claude Desktop via MCP (Model Context Protocol):
+
+```bash
+# Install the Agent0 MCP server
+npm install -g @agent0/mcp-server
+
+# Configure Claude Desktop
+# Add to your Claude Desktop config:
+# ~/.config/claude/config.json (macOS/Linux)
+# %APPDATA%\Claude\config.json (Windows)
+```
+
+Add the following to your Claude Desktop configuration:
+
+```json
+{
+  "mcpServers": {
+    "agent0": {
+      "command": "npx",
+      "args": ["@agent0/mcp-server"],
+      "env": {
+        "AGENT0_API_KEY": "your-api-key-here"
+      }
+    }
+  }
+}
+```
+
+## Configuration
+
+After installation, configure your Agent0 skills:
+
+### Environment Variables
+
+Create a `.env` file in your project root:
+
+```env
+AGENT0_API_KEY=your_api_key_here
+AGENT0_CHAIN_ID=1  # Default chain (Ethereum Mainnet)
+```
+
+### Skills Configuration
+
+Agent0 skills include:
+
+- **Agent Registration** - Register and manage AI agents on-chain
+- **Search & Discovery** - Find and query registered agents
+- **Feedback System** - Give and receive feedback on agent performance
+- **x402 Payments** - Handle agent-to-agent payments
+
+## Verification
+
+Test your installation:
+
+```bash
+# Verify Agent0 CLI is installed
+agent0 --version
+
+# Check skill status
+agent0 skills list
+```
+
+## Next Steps
+
+- [Configure your first agent](/usage/configure-agents)
+- [Register an agent on-chain](/usage/registration-ipfs)
+- [Explore the SDK API](/api-reference/sdk-api)
+
+## Troubleshooting
+
+If you encounter issues:
+
+1. Ensure your API key is valid
+2. Check that your chain ID is supported
+3. Verify network connectivity
+4. Review the [SDK documentation](/usage/install) for platform-specific issues

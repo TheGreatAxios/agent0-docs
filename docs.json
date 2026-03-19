@@ -1,0 +1,148 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "linden",
+  "mode": "light",
+  "name": "Agent0 SDK",
+  "description": "Agent0 is an AI lab researching game theory in agent networks. We shipped the leading ERC-8004 SDK and Protocol Agent, a research work on how agents could use cryptography in everyday life.",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#ff0000",
+    "light": "#ff4444",
+    "dark": "#cc0000"
+  },
+  "seo": {
+    "indexing": "all",
+    "title": "Agent0 SDK | Intelligence grows in networks",
+    "description": "Agent0 is an AI lab researching game theory in agent networks. We shipped the leading ERC-8004 SDK and Protocol Agent, a research work on how agents could use cryptography in everyday life.",
+    "og:title": "Agent0 SDK | Intelligence grows in networks",
+    "og:description": "Agent0 is an AI lab researching game theory in agent networks. We shipped the leading ERC-8004 SDK and Protocol Agent, a research work on how agents could use cryptography in everyday life.",
+    "og:image": "https://ag0.xyz/og-image.png",
+    "twitter:title": "Agent0 SDK | Intelligence grows in networks",
+    "twitter:description": "Agent0 is an AI lab researching game theory in agent networks. We shipped the leading ERC-8004 SDK and Protocol Agent, a research work on how agents could use cryptography in everyday life.",
+    "twitter:image": "https://ag0.xyz/og-image.png",
+    "twitter:card": "summary_large_image"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "index",
+              "welcome/key-concepts",
+              "welcome/architecture",
+              "welcome/erc-8004",
+              "welcome/supported-networks"
+            ]
+          },
+          {
+            "group": "Installation & Setup",
+            "pages": [
+              "usage/install",
+              "usage/configure-agents"
+            ]
+          },
+          {
+            "group": "Registration",
+            "pages": [
+              "usage/registration-ipfs",
+              "usage/registration-http",
+              "usage/registration-onchain-data-uri"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "usage/search",
+              "usage/use-feedback",
+              "usage/transfer-agents"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "usage/browser-wallets",
+              "usage/a2a",
+              "usage/x402"
+            ]
+          },
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/quick-start",
+              "examples/agent-update",
+              "examples/feedback-usage",
+              "examples/search-agents",
+              "examples/x402-a2a"
+            ]
+          },
+          {
+            "group": "Subgraph",
+            "pages": [
+              "subgraph/intro",
+              "subgraph/data-structures",
+              "subgraph/example-queries"
+            ]
+          },
+          {
+            "group": "AI Development",
+            "pages": [
+              "ai-development/install-skills"
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "GitHub - Python SDK",
+          "href": "https://github.com/agent0lab/agent0-py",
+          "icon": "github"
+        },
+        {
+          "anchor": "GitHub - TypeScript SDK",
+          "href": "https://github.com/agent0lab/agent0-ts",
+          "icon": "github"
+        },
+        {
+          "anchor": "Telegram",
+          "href": "https://t.me/agent0kitchen",
+          "icon": "telegram"
+        }
+      ]
+    }
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:team@ag0.xyz"
+      }
+    ]
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/agent0lab",
+      "x": "https://x.com/agent0xyz"
+    }
+  }
+}

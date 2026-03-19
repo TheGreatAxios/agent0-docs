@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 32" fill="none">
+  <!-- Red square icon -->
+  <rect x="0" y="0" width="32" height="32" fill="#ff0000"/>
+  <!-- agent0 text -->
+  <text x="40" y="24" fill="black" font-size="18" font-weight="bold" font-family="Inter, Arial, sans-serif">agent0</text>
+</svg>
